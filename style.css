@@ -1,0 +1,41 @@
+:root{
+    --bob: rgb(3, 4, 3);
+    --w: white;
+    --gray: rgb(121, 118, 118);
+    --green: green;
+    --red:red;
+}
+
+.dark{
+    --bob: rgb(127, 128, 127);
+    --w: rgb(4, 4, 4);
+     --gray: rgb(47, 41, 41);
+}
+
+.red{
+    --bob: rgb(237, 245, 6);
+    --w: rgba(18, 222, 240, 0.855);
+     --gray: rgb(46, 14, 14);
+}
+
+
+body{
+    background-color: var(--w);
+    color: var(--bob);
+}
+
+button{
+    width: 150px;
+    height: 50px;
+    background-color: var(--gray);
+    color: var(--w);
+    border-radius: 30px;
+    border: none;
+    font-size: 20px;
+}
+
+.bob{
+    width: 50px;
+    background-color: var(--w);
+    border: 1px solid black;
+}
